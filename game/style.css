@@ -1,0 +1,35 @@
+/* Lantern Lane page chrome: a deep dusk backdrop so the two lit
+   panels carry the whole frame. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(120% 90% at 50% 0%, #33255c 0%, #1b1533 55%, #120e26 100%);
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+  gap: 8px;
+}
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(232, 179, 106, 0.25);
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+#foot {
+  margin: 0;
+  color: #a68fd0;
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+}
